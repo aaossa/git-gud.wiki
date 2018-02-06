@@ -1,0 +1,1 @@
+If you have any questions when using `git-gud`, feel free to [open a new issue](https://github.com/aaossa/git-gud/issues/new) ❓ 
